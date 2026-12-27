@@ -1,0 +1,44 @@
+{
+	"name": "Aurora Glass",
+	"author": "Aurora Glass",
+	"description": "极光玻璃风格 Steam 主题：玻璃拟态面板 + 极光渐变 + 可调配色。支持中英文界面，自动适配设置里的颜色。",
+	"version": "1.1.0",
+	"tags": [
+		"Dark",
+		"Glass",
+		"Gradient",
+		"Aurora"
+	],
+	"UseDefaultPatches": true,
+	"RootColors": "colors.css",
+	"Conditions": {
+		"极光动态背景 / Animated Aurora": {
+			"description": "关闭后只保留静态渐变背景，帧率更低",
+			"tab": "外观",
+			"default": "yes",
+			"values": {
+				"yes": {
+					"TargetCss": {
+						"affects": [".*"],
+						"src": "aurora-motion.css"
+					}
+				},
+				"no": {}
+			}
+		},
+		"自定义背景图 / Custom Backdrop": {
+			"description": "把图片放到 assets/backdrop.jpg（或 .png/.webp），主题会把它作为背景层的底图",
+			"tab": "外观",
+			"default": "no",
+			"values": {
+				"yes": {
+					"TargetCss": {
+						"affects": [".*"],
+						"src": "backdrop.css"
+					}
+				},
+				"no": {}
+			}
+		}
+	}
+}

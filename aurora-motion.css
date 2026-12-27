@@ -1,0 +1,25 @@
+/* 极光动态层：极慢的横向漂移，只用 transform，不触发重排 */
+html body::before {
+	background-size: 200% 200% !important;
+	animation: ag-aurora-drift 28s ease-in-out infinite alternate;
+}
+
+@keyframes ag-aurora-drift {
+	0% {
+		background-position: 0% 0%;
+	}
+
+	50% {
+		background-position: 60% 30%;
+	}
+
+	100% {
+		background-position: 100% 100%;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	html body::before {
+		animation: none !important;
+	}
+}

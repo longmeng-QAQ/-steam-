@@ -1,0 +1,8 @@
+/* 自定义背景图：铺在极光层下面，玻璃面板会把它透出来 */
+html body {
+	background-image: linear-gradient(180deg, rgba(11, 15, 24, 0.35), rgba(11, 15, 24, 0.78)),
+		var(--ag-backdrop, url("assets/backdrop.jpg")) !important;
+	background-size: cover !important;
+	background-position: center !important;
+	background-attachment: fixed !important;
+}

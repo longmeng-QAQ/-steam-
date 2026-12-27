@@ -1,0 +1,57 @@
+:root {
+	/*
+	 * @name 主色 / Accent
+	 * @description 按钮、选中态、进度条与高亮的主色
+	 */
+	--ag-accent: #4cc9f0;
+	/*
+	 * @name 主色强调 / Accent Strong
+	 * @description 悬停、按下与焦点环使用的加深主色
+	 */
+	--ag-accent-strong: #2f9fd0;
+	/*
+	 * @name 辅助色 / Accent 2
+	 * @description 渐变副色：与主色组成双色渐变
+	 */
+	--ag-accent-2: #a86bff;
+	/*
+	 * @name 底色 / Base
+	 * @description 整体背景的基色，玻璃面板在其上叠加
+	 */
+	--ag-bg: #0b0f18;
+	/*
+	 * @name 面板底色 / Panel
+	 * @description 弹窗、卡片、输入框等面板的实色底
+	 */
+	--ag-panel: #121826;
+	/*
+	 * @name 面板浮层 / Panel Raised
+	 * @description 悬停、弹出菜单等浮起一层的底色
+	 */
+	--ag-panel-raised: #1a2233;
+	/*
+	 * @name 描边 / Border
+	 * @description 面板、输入框、分隔线的边框色
+	 */
+	--ag-border: #24304a;
+	/*
+	 * @name 主文字 / Text
+	 * @description 标题与主要正文
+	 */
+	--ag-text: #e6edf8;
+	/*
+	 * @name 次文字 / Text Dim
+	 * @description 说明、副标题、占位符
+	 */
+	--ag-text-dim: #93a4bf;
+	/*
+	 * @name 玻璃透明度 / Glass
+	 * @description 玻璃面板的不透明度，越小越透，建议 0.55–0.85
+	 */
+	--ag-glass: 0.72;
+	/*
+	 * @name 强调光晕 / Glow
+	 * @description 焦点环与高亮光晕的强度，建议 0.2–0.6
+	 */
+	--ag-glow: 0.35;
+}
