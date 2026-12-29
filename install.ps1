@@ -46,9 +46,13 @@ if (-not (Test-Path $themesDir)) {
 }
 
 $target = Join-Path $themesDir $ThemeName
+$backup = Join-Path $themesDir ($ThemeName + '.backup')
+
+# 先备份旧主题再替换；失败也不会丢东西
 if (Test-Path $target) {
-    Write-Host "已存在旧版本，先移除：$target"
-    Remove-Item -LiteralPath $target -Recurse -Force
+    if (Test-Path $backup) { Remove-Item -LiteralPath $backup -Recurse -Force }
+    Move-Item -LiteralPath $target -Destination $backup -Force
+    Write-Host "已备份旧主题到：$backup"
 }
 
 New-Item -ItemType Directory -Path $target -Force | Out-Null

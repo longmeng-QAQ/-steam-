@@ -205,3 +205,65 @@ body.DesktopUI .SVGIcon_Throbber circle {
 		transition: none !important;
 	}
 }
+
+/* ── 游戏页「安装 / 开始游戏」主按钮：实际类名随客户端版本变化，命中常见哈希 ── */
+body.DesktopUI button[class*="AppActionButton"],
+body.DesktopUI button[class*="QsZdWtHTlIK9KIKbscNTt"],
+body.DesktopUI button.DialogButton.GreenPlay,
+body.DesktopUI button[class*="primaryAction"] {
+	background: var(--ag-gradient) !important;
+	background-size: 200% 100% !important;
+	background-position: 0% 50% !important;
+	border-color: transparent !important;
+	color: #06121c !important;
+	font-weight: 600 !important;
+	box-shadow: 0 8px 26px rgba(76, 201, 240, 0.32) !important;
+}
+
+body.DesktopUI button[class*="AppActionButton"]:hover,
+body.DesktopUI button[class*="QsZdWtHTlIK9KIKbscNTt"]:hover,
+body.DesktopUI button.DialogButton.GreenPlay:hover {
+	background-position: 100% 50% !important;
+	filter: brightness(1.06) !important;
+}
+
+/* ── 详情页 / 库页实色底压掉，让极光层透出来 ── */
+body.DesktopUI [class*="AppDetailsRoot"],
+body.DesktopUI [class*="AppDetailsContainer"],
+body.DesktopUI [class*="AppDetailsContent"],
+body.DesktopUI [class*="_3MrYvAGQ"],
+body.DesktopUI [class*="PlaySection"],
+body.DesktopUI [class*="ActionRow"] {
+	background-color: transparent !important;
+	background-image: none !important;
+}
+
+html body #root,
+html body #root > div {
+	background-color: transparent !important;
+	background-image: none !important;
+}
+
+body.DesktopUI,
+body.DesktopUI > div {
+	background-color: var(--ag-bg) !important;
+}
+/* ── JS 识别的游戏主按钮（安装/开始游戏/启动…），按文字匹配，不依赖 Steam 哈希类名 ── */
+body.DesktopUI .ag-action,
+body.DesktopUI .ag-action:hover,
+body.DesktopUI .ag-action:active,
+body.DesktopUI .ag-action.gpfocus {
+	border-radius: var(--ag-radius-sm) !important;
+	background: var(--ag-gradient) !important;
+	background-size: 200% 100% !important;
+	background-position: 0% 50% !important;
+	border-color: transparent !important;
+	color: #06121c !important;
+	font-weight: 600 !important;
+	box-shadow: 0 8px 26px rgba(76, 201, 240, 0.32) !important;
+}
+
+body.DesktopUI .ag-action:hover {
+	background-position: 100% 50% !important;
+	filter: brightness(1.06) !important;
+}

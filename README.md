@@ -1,6 +1,6 @@
 # Aurora Glass
 
-极光玻璃风格的 Steam 主题。仓库：[github.com/longmeng-QAQ/蒸汽-](https://github.com/longmeng-QAQ/%E8%92%B8%E6%B1%BD-)玻璃拟态面板 + 极光渐变 + 可选自定义背景图，中英文界面都能用。
+极光玻璃风格的 Steam 主题。仓库：[github.com/longmeng-QAQ/-steam-](https://github.com/longmeng-QAQ/-steam-)玻璃拟态面板 + 极光渐变 + 可选自定义背景图，中英文界面都能用。
 
 ![Skin format](https://img.shields.io/badge/format-skin.json-4cc9f0) ![Millennium](https://img.shields.io/badge/Millennium-theme-a86bff) ![CSS](https://img.shields.io/badge/CSS-vanilla-24304a) ![License](https://img.shields.io/badge/license-MIT-93a4bf)
 
@@ -12,6 +12,21 @@
 - **自定义背景图**：往 `assets/backdrop.jpg`（或 `.png` / `.webp`）丢一张图，主题页勾选「自定义背景图」即可。
 - **中英双语**：设置项与颜色名都带 中文 / English 对照。
 - **低开销**：只覆盖颜色与质感，不动布局；动画仅用 `transform / background-position`，并尊重 `prefers-reduced-motion`。
+
+
+## 下载安装包
+
+不想手动放文件的话，直接下载 Release 里的安装器：
+
+- **AuroraGlass-Setup.exe** — 双击 → 点「安装主题」→ 重启 Steam → 设置里选 Aurora Glass；点「一键还原」可恢复原状。只需这一个文件，主题已内嵌。
+- **AuroraGlass-theme.zip** — 解压后把整个文件夹放到 Steam\millennium\themes\AuroraGlass\，效果相同。
+
+直链（点开即下载）：
+
+- 安装器 exe：https://github.com/longmeng-QAQ/-steam-/releases/download/v1.1.0/AuroraGlass-Setup.exe
+- 主题包 zip：https://github.com/longmeng-QAQ/-steam-/releases/download/v1.1.0/AuroraGlass-theme.zip
+
+发布页（含更新记录）：https://github.com/longmeng-QAQ/-steam-/releases
 
 ## 安装
 
@@ -49,7 +64,7 @@ powershell -ExecutionPolicy Bypass -File .\uninstall.ps1
 
 ### 方式三：exe 一键安装 / 还原（Windows）
 
-下载 `installer/AuroraGlass-Installer.exe`（单个文件，无需安装任何运行时），双击打开：
+下载 `AuroraGlass-Installer.exe`（单个文件，无需安装任何运行时），双击打开：
 
 1. 自动填好 Steam 目录（可点「浏览…」修改）；
 2. 点「安装主题」→ 主题会解压到 `millennium\themes\AuroraGlass\`；
