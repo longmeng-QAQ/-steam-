@@ -23,8 +23,8 @@
 
 直链（点开即下载）：
 
-- 安装器 exe：https://github.com/longmeng-QAQ/-steam-/releases/download/v1.1.0/AuroraGlass-Setup.exe
-- 主题包 zip：https://github.com/longmeng-QAQ/-steam-/releases/download/v1.1.0/AuroraGlass-theme.zip
+- 安装器 exe：https://github.com/longmeng-QAQ/-steam-/releases/download/v1.1.1/AuroraGlass-Setup.exe
+- 主题包 zip：https://github.com/longmeng-QAQ/-steam-/releases/download/v1.1.1/AuroraGlass-theme.zip
 
 发布页（含更新记录）：https://github.com/longmeng-QAQ/-steam-/releases
 
